@@ -1,1 +1,3 @@
-Welcome to the Lorelei-bot wiki!
+# Welcome to Lorelei-bot Wiki!
+
+Here you can find info about custom features like configuration or Placeholders
