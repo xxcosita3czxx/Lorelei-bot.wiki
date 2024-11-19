@@ -1,1 +1,1 @@
-### Some things to know when helping with development
+> Some things to know when helping with development
